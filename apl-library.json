@@ -1,18 +1,19 @@
 {
-  "name": "barcode",
-  "version": "1.0.0",
-  "title": "مكتبة barcode للغة APL",
-  "description": "الباركود. كلمات عربية للغة APL تلف حزمة barcode.",
-  "entry": "barcode_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-barcode"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "barcode"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-barcode"
+ "name": "barcode",
+ "version": "1.0.0",
+ "title": "مكتبة barcode للغة APL",
+ "description": "الباركود. كلمات عربية للغة APL تلف حزمة barcode.",
+ "entry": "barcode_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-barcode"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "barcode"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-barcode",
+ "package": "barcode"
 }
