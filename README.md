@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة barcode للغة APL
 
 الباركود. كلمات عربية للغة APL تلف حزمة Python الحقيقية `barcode`.
